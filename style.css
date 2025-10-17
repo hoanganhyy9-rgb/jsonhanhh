@@ -1,0 +1,355 @@
+/* ==========================
+   RESET + FONT
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f7f8fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ==========================
+   HEADER
+========================== */
+header {
+  background: #ff4d6d;
+  color: #fff;
+  padding: 15px 30px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffe6ea;
+  text-decoration: underline;
+}
+
+/* ==========================
+   PRODUCT GRID
+========================== */
+#all-product,
+#product-hot,
+#product-laptop,
+#product-dienthoai {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 40px;
+  justify-items: center;
+}
+
+.product {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.3s;
+  width: 100%;
+  max-width: 250px;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product h4 {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.product p {
+  font-size: 15px;
+  color: #666;
+}
+
+.product button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.product button:hover {
+  background: #e63950;
+}
+
+/* ==========================
+   PRODUCT DETAIL
+========================== */
+.product-detail {
+  display: flex;
+  gap: 30px;
+  padding: 50px;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  margin: 40px auto;
+  max-width: 900px;
+}
+
+.product-detail img {
+  width: 350px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-info h2 {
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.product-info button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-info button:hover {
+  background: #e63950;
+}
+
+/* ==========================
+   CART
+========================== */
+#cart-container {
+  background: #fff;
+  padding: 25px;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 1000px;
+}
+
+#cart-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+#cart-container th, #cart-container td {
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  padding: 10px;
+}
+
+#cart-container th {
+  background: #ff4d6d;
+  color: white;
+}
+
+#cart-container button {
+  background: #ff4d6d;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#cart-container button:hover {
+  background: #e63950;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+  background: #ff4d6d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  border-radius: 10px 10px 0 0;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+@media (max-width: 900px) {
+  #all-product,
+  #product-hot,
+  #product-laptop,
+  #product-dienthoai {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-detail {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-detail img {
+    width: 90%;
+  }
+}
+
+@media (max-width: 600px) {
+  #all-product,
+  #product-hot,
+  #product-laptop,
+  #product-dienthoai {
+    grid-template-columns: 1fr;
+  }
+}
+/* ==========================
+   HEADER MỚI
+========================== */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header-container nav {
+  flex: 1;
+  text-align: center;
+}
+
+.header-container nav a {
+  color: white;
+  margin: 0 12px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.header-container nav a:hover {
+  color: #ffe6ea;
+  text-decoration: underline;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.search-box input {
+  border: none;
+  padding: 6px 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-box button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+#cart-link {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#cart-link:hover {
+  color: #ffe6ea;
+}
+
+/* ==========================
+   ADMIN PAGE
+========================== */
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin: 20px 0;
+}
+
+.admin-form input,
+.admin-form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.admin-form button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-form button:hover {
+  background: #e63950;
+}
+
+#admin-product-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#admin-product-table th, #admin-product-table td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 10px;
+}
+
+#admin-product-table th {
+  background: #ff4d6d;
+  color: white;
+}

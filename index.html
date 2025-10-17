@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cửa hàng điện tử</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-container">
+      <h1>🛒 Cửa hàng điện tử</h1>
+      <nav>
+        <a href="index.html">🏠 Trang chủ</a>
+        <a href="product.html">🛍 Sản phẩm</a>
+        <a href="#">📝 Đăng ký</a>
+        <a href="#">🔐 Đăng nhập</a>
+      </nav>
+      <div class="header-right">
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="Tìm sản phẩm...">
+          <button id="search-btn">🔍</button>
+        </div>
+        <a href="#" id="cart-link">🛒 Giỏ hàng (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- DANH MỤC SẢN PHẨM -->
+  <main>
+    <h1>Sản phẩm nổi bật</h1>
+    <section id="product-hot">
+      <h2 style="text-align:center; margin:20px 0;">🔥 Sản phẩm nổi bật</h2>
+      <div id="product-hot" class="product-grid"></div>
+    </section>
+
+    <h1>Sản phẩm Laptop</h1>
+    <section id="product-laptop">
+      <h2 style="text-align:center; margin:20px 0;">💻 Laptop</h2>
+      <div id="product-laptop" class="product-grid"></div>
+    </section>
+
+    <h1>Sản phẩm Điện Thoại</h1>
+    <section id="product-dienthoai">
+      <h2 style="text-align:center; margin:20px 0;">📱 Điện thoại</h2>
+      <div id="product-dienthoai" class="product-grid"></div>
+    </section>
+  </main>
+
+  <!-- GIỎ HÀNG -->
+  <div id="cart-container"></div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Cửa hàng điện tử | Thiết kế bởi Hoàng Anh ❤️</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
